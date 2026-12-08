@@ -1,22 +1,11 @@
-/* class Thread{
-    public static void sleep(long x) throws InterruptedException{
-    
-    }
-}*/
+import java.io.*;
 class Demo{
-    public static void main(String args[]){
-        System.out.println("Start main");
-        int[] ar=new int[3];
-        
-        try{
-            ar[-3]=100;
-            Thread.sleep(2000);
-        }catch(InterruptedException ex){
-            System.out.println("Caught the innterrupted excption thrown by thread class");
-        }catch(IndexOutOfBoundsException ex){
-            System.out.println("index error");
-        }
-        
-        System.out.println("End main");
+    public static void main(String args[])throws IOException{
+        File f1=new File("Customer.txt");
+        System.out.println("f1: "+f1.exists());
+        boolean b=f1.createNewFile();
+		System.out.println("Created f1  : "+b); //true
+		System.out.println("f1 : "+f1.exists());//true
+
     }
 }
