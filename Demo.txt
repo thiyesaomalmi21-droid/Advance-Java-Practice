@@ -1,0 +1,30 @@
+import java.io.*;
+import java.util.*;
+class Demo{
+	public static void main(String args[])throws IOException{
+		FileInputStream fis=new FileInputStream("Demo.java");
+		FileOutputStream fos=new FileOutputStream("Demo.txt",true);
+		
+		int code=fis.read();
+		while(code!=-1){
+			fos.write((char)code);
+			code=fis.read();
+		}
+		//fos.flush(); //no need to call flush(auto flush)
+	}
+}
+import java.io.*;
+import java.util.*;
+class Demo{
+	public static void main(String args[])throws IOException{
+		FileInputStream fis=new FileInputStream("Demo.java");
+		FileOutputStream fos=new FileOutputStream("Demo.txt",true);
+		
+		int code=fis.read();
+		while(code!=-1){
+			fos.write((char)code);
+			code=fis.read();
+		}
+		//fos.flush(); //no need to call flush(auto flush)
+	}
+}
