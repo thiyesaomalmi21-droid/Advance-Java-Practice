@@ -8,7 +8,7 @@ class Demo{
         
         System.out.println("Demo ia file : "+f1.isFile());
         System.out.println("Com is a file :"+f2.isFile());
-        System.out.println();
-        System.out.println();
+        System.out.println("Demo is a directory :"+f1.isDirectory());
+        System.out.println("Com is a directory :"+f2.isDirectory());
     }
 }
