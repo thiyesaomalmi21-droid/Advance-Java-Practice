@@ -1,11 +1,11 @@
 import java.io.*;
 class Demo{
     public static void main(String args[])throws IOException{
-        File f1=new File("Omalmi.txt");
-        System.out.println(f1.exists());
+        File f2=new File("COM");
+        System.out.println(f2.exists());
         
-        boolean b=f1.createNewFile();
-        System.out.println("Created: "+b);
-        System.out.println(f1.exists());
+        boolean b=f2.mkdir();
+        System.out.println(f2.exists());
+        
     }
 }
